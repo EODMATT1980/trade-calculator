@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trade Calculator - Support</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+            color: #333;
+            background: #fafafa;
+        }
+        h1 { color: #1a1a1a; border-bottom: 2px solid #007AFF; padding-bottom: 10px; }
+        h2 { color: #1a1a1a; margin-top: 30px; }
+        h3 { color: #444; }
+        .feature-section { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 20px; margin: 15px 0; }
+        .tip { background: #e8f4f8; border-left: 4px solid #007AFF; padding: 10px 15px; margin: 10px 0; }
+        code { background: #f0f0f0; padding: 2px 6px; border-radius: 3px; font-size: 0.95em; }
+    </style>
+</head>
+<body>
+    <h1>Trade Calculator Support</h1>
+
+    <h2>Getting Started</h2>
+    <p>Trade Calculator features three swipeable screens. Swipe left or right to navigate between them:</p>
+
+    <div class="feature-section">
+        <h3>Screen 1: Scientific Calculator</h3>
+        <p>A full-featured scientific calculator with support for:</p>
+        <ul>
+            <li>Basic arithmetic (+, −, ×, ÷)</li>
+            <li>Trigonometric functions (Sin, Cos, Tan and inverses)</li>
+            <li>Feet-inches-fractions math with configurable precision (1/2 through 1/64)</li>
+            <li>Degree/radian/segment conversions</li>
+            <li>Memory registers (M1, M2, M+)</li>
+            <li>Triangle solver (x, y, r, θ registers)</li>
+        </ul>
+        <div class="tip">
+            <strong>Tip:</strong> Press <code>Conv</code> to access secondary functions shown in yellow above each key.
+        </div>
+    </div>
+
+    <div class="feature-section">
+        <h3>Screen 2: Trade Functions</h3>
+        <p>Specialized construction calculations:</p>
+        <ul>
+            <li><strong>Hip/V</strong> — Hip and valley rafter calculations</li>
+            <li><strong>Tri/Pitch</strong> — Triangle and pitch computations</li>
+            <li><strong>Jack</strong> — Jack rafter calculations</li>
+            <li><strong>Tri/Jack</strong> — Triangle jack rafter solver</li>
+            <li><strong>Offset</strong> — Pipe and duct offset calculations</li>
+            <li><strong>Col/Cone</strong> — Column and cone layout calculations</li>
+        </ul>
+        <div class="tip">
+            <strong>Tip:</strong> This screen includes the same number pad and operators as Screen 1, so you can perform calculations without switching screens.
+        </div>
+    </div>
+
+    <div class="feature-section">
+        <h3>Screen 3: Duct Calculator</h3>
+        <p>HVAC duct sizing tool based on the ASHRAE friction loss equation. Enter any two of four values to solve for the remaining two:</p>
+        <ul>
+            <li><strong>Air Flow</strong> — CFM (Imperial) or L/s (SI)</li>
+            <li><strong>Friction Loss</strong> — in.wg/100ft (Imperial) or Pa/m (SI)</li>
+            <li><strong>Velocity</strong> — FPM (Imperial) or m/s (SI)</li>
+            <li><strong>Duct Diameter</strong> — inches (Imperial) or mm (SI)</li>
+        </ul>
+        <p>Toggle between Imperial and SI units with the button at the top. Equivalent rectangular duct sizes are shown automatically when the diameter is solved.</p>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>How do I switch between fraction precision modes?</h3>
+    <p>Tap the fraction mode button (labeled <code>STD</code>, <code>1/16</code>, etc.) to cycle through available precision: Standard decimal, 1/2, 1/4, 1/8, 1/16, 1/32, and 1/64.</p>
+
+    <h3>How do I enter feet and inches?</h3>
+    <p>Enter a number, then press <code>Feet</code>. Enter another number and press <code>Inch</code>. The calculator handles feet-inches arithmetic natively.</p>
+
+    <h3>How do I use the Conv (Convert) key?</h3>
+    <p>Press <code>Conv</code> once to activate secondary functions. The yellow labels above each key show what the secondary function is. Press the desired key to execute that function. Conv mode deactivates automatically after one use.</p>
+
+    <h3>How does the Duct Calculator work?</h3>
+    <p>Enter any two values and the remaining two are calculated automatically. The most recently entered two fields are used as inputs. If you change a third field, the oldest input is replaced.</p>
+
+    <h2>Contact Support</h2>
+    <p>For bug reports, feature requests, or questions, please contact us through the App Store or leave a review. We read every message and strive to respond promptly.</p>
+</body>
+</html>
